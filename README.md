@@ -73,6 +73,15 @@ cd TERMUX-SETUP
 python setup.py
 ```
 
+## 🎬 Example
+
+The following GIF demonstrates the Termux Setup interface and workflow.
+
+<p align="center">
+  <img src="https://github.com/cyber-army-20/TERMUX-SETUP/blob/1028510afa31d4a49facf626e1c0cd2860720237/Files/Setup.gif" alt="Termux Setup Demo" width="100%">
+</p>
+
+
 ## 💻 Usage
 
 1. Start the script:
@@ -143,13 +152,6 @@ The script attempts to install the following Python packages using `pip`:
 
 > **Note:** Package availability and compatibility depend on your Termux repositories, Android environment, and Python version. The script attempts each installation separately. A failed package does not automatically stop the remaining installation attempts.
 
-## 🎬 Example
-
-The following GIF demonstrates the Termux Setup interface and workflow.
-
-<p align="center">
-  <img src="https://github.com/cyber-army-20/TERMUX-SETUP/blob/1028510afa31d4a49facf626e1c0cd2860720237/Files/Setup.gif" alt="Termux Setup Demo" width="100%">
-</p>
 
 ## 📄 License
 
@@ -180,3 +182,4 @@ You may use, copy, modify, merge, publish, distribute, sublicense, and sell copi
 <p align="center">
   ⭐ If you find this project useful, please consider giving it a star on GitHub.
 </p>
+ 
