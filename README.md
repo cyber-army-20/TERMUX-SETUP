@@ -3,7 +3,6 @@
 <p align="center">
   <b>Automated Termux Package & Python Module Installer</b>
 </p>
-
 <p align="center">
   ![Author](https://img.shields.io/badge/Author-1.3-cyan?style=for-the-badge)
   <img src="https://img.shields.io/badge/Author-CyberArmy-cyan?style=for-the-badge">
