@@ -5,7 +5,7 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Author-CyberArmy-cyan?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Version-1.3-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Version-1.3-magenta?style=for-the-badge">
   <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Termux-black?style=for-the-badge" alt="Platform: Termux">
   <img src="https://img.shields.io/badge/License-MIT-orange?style=for-the-badge" alt="MIT License">
